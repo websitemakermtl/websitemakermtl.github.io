@@ -391,6 +391,7 @@
   }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Website Maker", "alternateName": "Créateur de sites Montréal", "url": "https://websitemaker.me/", "email": "alexis-sites@muse.ai", "description": "Créateur de sites web pour commerces locaux à Montréal, prêts en moins de 2 jours, dès 199 $ tout inclus.", "areaServed": "Montréal", "priceRange": "199 $", "sameAs": ["https://www.instagram.com/websitemaker.mtl/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien coûte un site pour un commerce local à Montréal ?","acceptedAnswer":{"@type":"Answer","text":"Dès 199 $ tout inclus pour un site vitrine complet, prêt en moins de deux jours."}},{"@type":"Question","name":"En combien de temps mon site est-il prêt ?","acceptedAnswer":{"@type":"Answer","text":"En moins de deux jours, maximum deux jours."}},{"@type":"Question","name":"C'est quoi un agent vocal IA pour mon commerce ?","acceptedAnswer":{"@type":"Answer","text":"Une réceptionniste virtuelle qui répond aux clients 24 h sur 24, en français et en anglais."}}]}</script>
 </head>
 <body>
 <canvas id="stars" aria-hidden="true"></canvas>
@@ -469,6 +470,104 @@
       <div id="steps"></div>
     </div>
   </section>
+
+  <style>
+    .wm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+    .wm-card{border:1px solid var(--line);border-radius:18px;padding:22px;background:rgba(255,255,255,.03)}
+    .wm-card h3{margin:0 0 10px;font-size:20px}
+    .wm-card p{margin:0;color:var(--muted);line-height:1.55}
+    .wm-num{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.12em}
+    .wm-faq details{border-top:1px solid var(--line);padding:18px 0}
+    .wm-faq summary{cursor:pointer;font-weight:700;font-size:18px}
+    .wm-faq p{color:var(--muted);line-height:1.6}
+    #voiceAgent{position:fixed;right:18px;bottom:18px;z-index:80}
+    #voiceBtn{border:0;border-radius:999px;padding:14px 20px;background:var(--accent);color:#0a0a09;font-weight:800;cursor:pointer;box-shadow:0 12px 34px rgba(0,0,0,.45)}
+    #voicePanel{display:none;width:min(340px,calc(100vw - 36px));margin-bottom:12px;border:1px solid var(--line);border-radius:20px;padding:18px;background:#121210;color:var(--ink)}
+    #voicePanel.open{display:block}
+    #voiceText{color:var(--muted);line-height:1.55;min-height:72px}
+    .wm-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .wm-chips button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 12px;cursor:pointer}
+  </style>
+  <section id="services" class="sec">
+    <div class="wrap">
+      <div class="sec-head"><p class="wm-num">01 / SERVICES</p>
+        <h2 class="big display">Ton site,<br><span class="outline">de l'idée à la mise en ligne</span></h2></div>
+      <div class="wm-grid">
+        <article class="wm-card"><p class="wm-num">CRÉATION</p><h3>Site pour commerce local</h3><p>Café, barbier, fleuriste, boutique, restaurant, gym : un site mobile immersif qui présente tes produits, tes prix, tes horaires et te fait recevoir des demandes.</p></article>
+        <article class="wm-card"><p class="wm-num">REFONTE</p><h3>Refonte de site existant</h3><p>Ton site actuel a l'air vieux ou ne vend pas ? On le refait au niveau des meilleurs, sans perdre ton domaine ni ton contenu.</p></article>
+        <article class="wm-card"><p class="wm-num">BOUTIQUE</p><h3>Boutique en ligne</h3><p>Tes produits mis en scène comme un flux, commande simple, paiement en ligne. Zéro friction entre l'envie et l'achat.</p></article>
+        <article class="wm-card"><p class="wm-num">AGENT VOCAL IA</p><h3>Réceptionniste IA 24/7</h3><p>Un agent vocal qui répond à tes clients, qualifie les demandes, prend les rendez-vous et te transmet l'essentiel. Essaie la démo vocale sur cette page, en bas à droite.</p></article>
+        <article class="wm-card"><p class="wm-num">AUTOMATISATION</p><h3>Chatbot et automatisations</h3><p>Réponses automatiques aux questions fréquentes, demandes envoyées par courriel, rappels et suivis sans que tu aies à y penser.</p></article>
+        <article class="wm-card"><p class="wm-num">VISIBILITÉ</p><h3>Google et SEO local</h3><p>Site déclaré à Google et Bing, sitemap, titres optimisés pour ton métier à Montréal, compteur de visites inclus.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="integrations" class="sec">
+    <div class="wrap">
+      <div class="sec-head"><p class="wm-num">02 / INTÉGRATIONS</p>
+        <h2 class="big display">Branché sur<br><span class="outline">tes outils</span></h2></div>
+      <div class="wm-grid">
+        <article class="wm-card"><h3>Paiement</h3><p>Stripe, Interac, liens de paiement : tes clients paient sans te courir après.</p></article>
+        <article class="wm-card"><h3>Rendez-vous</h3><p>Réservation en ligne pour barbiers, salons, restaurants et services, avec confirmation automatique.</p></article>
+        <article class="wm-card"><h3>Courriel et CRM</h3><p>Chaque demande arrive dans ta boîte courriel, organisée, prête à répondre.</p></article>
+        <article class="wm-card"><h3>Instagram et Google</h3><p>Lien Instagram, fiche Google, avis clients et statistiques de visites pour savoir ce qui marche.</p></article>
+      </div>
+    </div>
+  </section>
+  <section id="faq" class="sec wm-faq">
+    <div class="wrap">
+      <div class="sec-head"><p class="wm-num">03 / FAQ</p>
+        <h2 class="big display">Questions<br><span class="outline">fréquentes</span></h2></div>
+      <details><summary>Combien coûte un site pour un commerce local à Montréal ?</summary><p>Dès 199 $ tout inclus pour un site vitrine complet : design, textes de base, mise en ligne et visibilité Google. Tu vois le résultat avant de payer le solde.</p></details>
+      <details><summary>En combien de temps mon site est-il prêt ?</summary><p>En moins de deux jours, maximum deux jours, dès que j'ai tes informations de base : nom, services, prix, horaires et photos si tu en as.</p></details>
+      <details><summary>C'est quoi un agent vocal IA pour mon commerce ?</summary><p>C'est une réceptionniste virtuelle qui répond à tes clients 24 h sur 24, en français et en anglais : questions fréquentes, rendez-vous, qualification des demandes. Tu peux essayer la démo vocale sur cette page.</p></details>
+      <details><summary>Je n'ai qu'une page Facebook, ça suffit ?</summary><p>Non : Facebook ne t'appartient pas et Google montre les sites, pas les pages. Un vrai site te rend trouvable sur Google et te donne l'air établi.</p></details>
+      <details><summary>Est-ce que je peux demander des changements ?</summary><p>Oui, deux changements sont inclus. Ensuite, chaque changement supplémentaire est facturé à petit prix, annoncé d'avance.</p></details>
+      <details><summary>Comment on commence ?</summary><p>Un courriel à alexis-sites@muse.ai avec le nom de ton commerce. Évaluation gratuite, réponse rapide, aucun engagement.</p></details>
+    </div>
+  </section>
+  <div id="voiceAgent">
+    <div id="voicePanel" role="dialog" aria-label="Agent vocal Website Maker">
+      <strong>Agent vocal Website Maker</strong>
+      <p id="voiceText">Bonjour ! Je suis l'agent vocal de Website Maker. Pose-moi une question sur les prix, les délais ou les services, ou touche un sujet ci-dessous.</p>
+      <div class="wm-chips">
+        <button type="button" data-q="prix">Les prix</button>
+        <button type="button" data-q="delai">Les délais</button>
+        <button type="button" data-q="services">Les services</button>
+        <button type="button" data-q="commencer">Commencer</button>
+      </div>
+    </div>
+    <button id="voiceBtn" type="button">🎙 Parler à l'agent vocal</button>
+  </div>
+  <script>
+  (function(){
+    var answers={
+      prix:"Un site complet pour un commerce local commence à 199 dollars tout inclus. Tu vois le résultat avant de payer le solde.",
+      delai:"Ton site est prêt en moins de deux jours, maximum deux jours, dès que j'ai tes informations de base.",
+      services:"Je crée des sites pour cafés, barbiers, fleuristes, boutiques, restaurants et gyms, avec boutique en ligne, rendez-vous, agent vocal IA et visibilité Google.",
+      commencer:"Écris un courriel à alexis-sites@muse.ai avec le nom de ton commerce. L'évaluation est gratuite et sans engagement.",
+      defaut:"Je peux te parler des prix, des délais et des services. Pour le reste, écris à alexis-sites@muse.ai, réponse rapide."
+    };
+    var panel=document.getElementById('voicePanel'),btn=document.getElementById('voiceBtn'),txt=document.getElementById('voiceText');
+    function speak(t){txt.textContent=t;try{var u=new SpeechSynthesisUtterance(t);u.lang='fr-CA';speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+    function reply(q){q=(q||'').toLowerCase();
+      if(/prix|co[uû]t|combien|tarif/.test(q))return speak(answers.prix);
+      if(/d[ée]lai|temps|jours|rapide|quand/.test(q))return speak(answers.delai);
+      if(/service|fait|site|boutique|agent/.test(q))return speak(answers.services);
+      if(/commenc|contact|courriel|email|appel/.test(q))return speak(answers.commencer);
+      speak(answers.defaut);}
+    btn.addEventListener('click',function(){
+      panel.classList.toggle('open');
+      if(!panel.classList.contains('open')){try{speechSynthesis.cancel();}catch(e){}return;}
+      speak("Bonjour ! Je suis l'agent vocal de Website Maker. Pose-moi ta question à voix haute, ou touche un sujet.");
+      var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+      if(SR){try{var r=new SR();r.lang='fr-CA';r.interimResults=false;
+        r.onresult=function(e){reply(e.results[0][0].transcript);};
+        r.onerror=function(){};setTimeout(function(){try{r.start();}catch(e){}},1400);}catch(e){}}
+    });
+    panel.querySelectorAll('[data-q]').forEach(function(b){b.addEventListener('click',function(){reply(b.getAttribute('data-q'));});});
+  })();
+  </script>
 
   <!-- FINAL -->
   <section class="final" id="final">
