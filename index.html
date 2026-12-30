@@ -1,109 +1,132 @@
-<!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Créateur de sites web à Montréal — Website Maker | websitemaker.me</title>
-<meta name="description" content="Website Maker, agence web et agence IA à Montréal : sites web, e-commerce, agents vocaux IA, chatbot, automatisation et marketing pour commerces locaux. Dès 149 $, prêt en moins de deux jours.">
+<meta name="description" content="Website Maker, agence web et agence IA à Montréal : sites web, e-commerce, agents vocaux IA, chatbot, automatisation et marketing pour commerces locaux. Dès 149 $.">
 <link rel="canonical" href="https://websitemaker.me/"><meta name="robots" content="index,follow"><link rel="icon" href="favicon.ico">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#05060a;color:#f4f1ea;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
-a{color:#ff7a1a;text-decoration:none}.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-.topnav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;padding:18px 90px 18px 16px;opacity:0;transform:translateY(-14px);pointer-events:none;transition:.5s;background:#05060a;border-bottom:1px solid rgba(255,255,255,.1)}
-.topnav.show{opacity:1;transform:none;pointer-events:auto}.topnav a{color:#ff7a1a;font-weight:600;font-size:15px}.topnav a:hover{color:#fff}
-.lang{position:fixed;top:16px;right:18px;z-index:70;color:#ff7a1a;font-weight:800;background:none;border:0;cursor:pointer;font-size:14px}
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:110px 0 60px;background:radial-gradient(900px 500px at 70% 20%,rgba(255,122,26,.16),transparent),#05060a}
-.eyebrow{color:#ff7a1a;font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:13px}
-h1{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(52px,10vw,132px);line-height:1.08;margin:18px 0}
-h1 .outline{color:transparent;-webkit-text-stroke:2px #f4f1ea}
-.lead{color:#b8b4aa;font-size:clamp(18px,2.4vw,24px);line-height:1.55;max-width:760px}
-.cta{display:inline-block;margin-top:28px;color:#ff7a1a;font-weight:800;font-size:19px;border-bottom:2px solid #ff7a1a;padding-bottom:4px}
-.marquee{overflow:hidden;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);padding:16px 0;white-space:nowrap}
-.track{display:inline-block;animation:scroll 28s linear infinite;font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(22px,4vw,40px)}
-.track span{margin:0 18px}.track .acc{color:#ff7a1a}@keyframes scroll{to{transform:translateX(-50%)}}
-section{padding:84px 0;border-top:1px solid rgba(255,255,255,.08)}
-.num{color:#ff7a1a;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
-h2{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(38px,7vw,84px);line-height:1;margin:14px 0 20px}
-.sub{color:#b8b4aa;font-size:19px;line-height:1.6;max-width:760px}
-.exscroll{overflow:hidden;margin-top:44px}.extrack{display:flex;gap:18px;width:max-content;animation:scroll 38s linear infinite}
-.exscroll:hover .extrack{animation-play-state:paused}
-.excard{width:min(380px,82vw);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:34px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.01))}
-.excard h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:34px;margin:10px 0}.excard p{color:#b8b4aa;line-height:1.6}
-.rows{margin-top:40px}.row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:baseline;padding:30px 0;border-top:1px solid rgba(255,255,255,.14)}
-.row:last-child{border-bottom:1px solid rgba(255,255,255,.14)}.row .n{color:#ff7a1a;font-weight:800}
-.row h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(26px,4vw,44px);margin:0 0 8px}
-.row p{color:#b8b4aa;line-height:1.6;margin:0;max-width:680px}.price{color:#ff7a1a;font-weight:800;white-space:nowrap;font-size:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:40px}
-.card{border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:30px}
-.card h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:28px;margin:8px 0}.card p{color:#b8b4aa;line-height:1.6}
-details{border-top:1px solid rgba(255,255,255,.14);padding:24px 0}summary{font-weight:800;font-size:20px;cursor:pointer}
-details p{color:#b8b4aa;line-height:1.65}.final{text-align:center}.final h2{font-size:clamp(48px,10vw,120px)}
-footer{padding:50px 0;border-top:1px solid rgba(255,255,255,.14);color:#b8b4aa}
-.social{display:flex;gap:24px;justify-content:center;padding:26px 0}
-.reveal{opacity:0;transform:translateY(38px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
-.chatbtn{position:fixed;right:18px;bottom:18px;z-index:80;background:#ff7a1a;color:#111;border:0;border-radius:999px;padding:14px 20px;font-weight:800;cursor:pointer}
-.chatpanel{position:fixed;right:18px;bottom:76px;z-index:80;width:min(360px,92vw);background:#101218;border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:22px;display:none}
-.chatpanel.open{display:block}.chatpanel input{width:100%;padding:12px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;margin-top:12px}
-@media(max-width:760px){.row{grid-template-columns:44px 1fr}.price{grid-column:2}.topnav{gap:13px;padding-right:76px}.topnav a{font-size:13px}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#050505;color:#fff;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:#fff;text-decoration:none} .wrap{max-width:1570px;margin:0 auto;padding:0 9vw}
+#loader{position:fixed;inset:0;background:#050505;z-index:200;display:flex;align-items:center;justify-content:center;transition:opacity .6s}
+#loader .ring{width:54px;height:54px;border:2px solid rgba(255,255,255,.2);border-top-color:#fff;border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.logo{position:fixed;left:9vw;top:38px;z-index:90;font-family:Anton,sans-serif;font-size:22px;line-height:1;text-transform:uppercase}
+.logo small{display:block;color:#ff7a1a;font-size:11px;letter-spacing:.3em;margin-top:4px}
+.navright{position:fixed;right:9vw;top:38px;z-index:90;display:flex;align-items:center;gap:38px}
+.pill{display:inline-block;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:16px 38px;font-size:17px;background:transparent}
+.pill:hover{border-color:#ff7a1a;color:#ff7a1a}
+.burger{background:none;border:0;cursor:pointer;padding:6px}.burger span{display:block;width:36px;height:3px;background:#fff;margin:10px 0}
+.langside{position:fixed;right:26px;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;gap:70px;font-family:Anton,sans-serif;font-size:13px}
+.langside button{background:none;border:0;color:#777;cursor:pointer;font:inherit}.langside button.on{color:#fff}
+.menu{position:fixed;inset:0;background:rgba(5,5,5,.98);z-index:100;display:none;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.menu.open{display:flex}.menu a{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(34px,6vw,58px);line-height:1.15}
+.menu a:hover{color:#ff7a1a}.menu .close{position:absolute;right:9vw;top:38px;background:none;border:0;color:#fff;font-size:38px;cursor:pointer}
+.menu .msocial{display:flex;gap:24px;margin-top:36px}
+section{position:relative;padding:170px 0;background:radial-gradient(900px 520px at 50% 45%,rgba(255,116,23,.13),transparent 70%)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 0}
+.hero h1{font-family:Anton,sans-serif;font-size:clamp(48px,7vw,96px);line-height:.98;margin:0;text-transform:uppercase}
+.hero h1 .l2{display:block;margin-left:18vw}
+.hero .pill{margin-top:44px;align-self:flex-start}
+.scrollhint{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);text-align:center;color:#ff7a1a}
+.scrollhint .mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.6);border-radius:14px;margin:0 auto 8px;position:relative}
+.scrollhint .mouse:after{content:"";position:absolute;left:50%;top:8px;width:6px;height:6px;background:#ff7a1a;border-radius:50%;transform:translateX(-50%);animation:drop 1.6s infinite}
+@keyframes drop{50%{top:20px;opacity:.3}}
+.intro{text-align:center}.intro .wrap{max-width:950px}
+h2.big{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(38px,4.5vw,64px);line-height:1.05;margin:0 0 26px}
+.intro p{font-size:20px;line-height:1.55;color:#d6d6d6;font-weight:300}
+.sub{font-size:28px;font-weight:300;color:#d6d6d6;line-height:1.4;max-width:760px}
+.pscroll{overflow:hidden;margin-top:60px}.ptrack{display:flex;gap:40px;width:max-content;animation:slide 42s linear infinite;padding:20px 0}
+.pscroll:hover .ptrack{animation-play-state:paused}@keyframes slide{to{transform:translateX(-50%)}}
+.pcard{width:min(760px,86vw);height:460px;border-radius:54px;overflow:hidden;flex:none;background:linear-gradient(150deg,rgba(255,116,23,.35),rgba(255,255,255,.04) 55%,#0a0a0a);display:flex;align-items:flex-end}
+.pcard:nth-child(odd){transform:rotate(-1.2deg)}.pcard:nth-child(even){transform:rotate(1.2deg)}
+.pcard-in{padding:45px;background:linear-gradient(transparent,rgba(0,0,0,.75));width:100%}
+.ploc{text-transform:uppercase;letter-spacing:.22em;font-size:12px;margin:0 0 10px}
+.pcard h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:38px;margin:0 0 8px}.pcard p{color:#d6d6d6;margin:0}
+.services h2{text-align:center;font-size:clamp(32px,3.4vw,46px)}
+.svcgrid{display:grid;grid-template-columns:1fr 1fr;gap:110px 120px;margin-top:90px}
+.svc-label{color:#ff7a1a;text-transform:uppercase;font-size:18px;font-weight:600;border-left:3px solid #ff7a1a;padding-left:14px;margin:0 0 25px}
+.svc-desc{font-size:clamp(24px,2.6vw,37px);font-weight:300;line-height:1.3;margin:0}
+.svc-line{width:145px;height:2px;background:#ff7a1a;margin:42px 0 16px}
+.svc a{font-weight:800;font-size:17px}.svc a:hover{color:#ff7a1a}
+.center{text-align:center;margin-top:90px}
+.clients{min-height:115vh;display:flex;flex-direction:column;justify-content:flex-end}
+.cloud{position:absolute;inset:80px 9vw auto 38vw;display:flex;flex-wrap:wrap;gap:70px 90px;align-items:center}
+.cloud span{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(20px,2.4vw,34px);opacity:.92}
+.final{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:left}
+.final h2{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(64px,12vw,176px);line-height:.92;margin:0}
+.final h2 .l2{display:block;margin-left:14vw}.final .acc{color:#ff7a1a}
+.btn-orange{display:inline-block;background:#ff7a1a;color:#111;font-weight:800;font-size:20px;border-radius:999px;padding:24px 52px;margin-top:80px}
+footer{padding:90px 0 50px;background:#050505}
+.fgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:60px}
+footer .flogo{font-family:Anton,sans-serif;text-transform:uppercase;font-size:26px}
+footer .slogan{text-transform:uppercase;letter-spacing:.24em;font-size:12px;color:#b8b8b8;line-height:2}
+footer nav a{display:block;text-transform:uppercase;font-size:17px;margin:0 0 18px}
+footer .contact p{color:#d6d6d6;line-height:1.7;margin:0 0 10px}
+.fsocial{display:flex;gap:22px;margin-top:26px}
+.fbottom{margin-top:70px;font-size:13px;color:#888;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.chatbtn{position:fixed;right:26px;bottom:26px;z-index:95;width:64px;height:64px;border-radius:50%;background:#ff7a1a;border:0;cursor:pointer;color:#fff;font-size:26px}
+.chatbtn:after{content:"";position:absolute;right:2px;top:2px;width:13px;height:13px;background:#2ecc71;border-radius:50%;border:2px solid #050505}
+.chatpanel{position:fixed;right:26px;bottom:104px;z-index:95;width:min(360px,92vw);background:#101010;border:1px solid #ff7a1a;border-radius:22px;padding:22px;display:none}
+.chatpanel.open{display:block}.chatpanel input{width:100%;padding:12px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;margin-top:12px}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.svcgrid{grid-template-columns:1fr;gap:70px}.fgrid{grid-template-columns:1fr}.cloud{position:static;margin-bottom:60px}.navright .pill{display:none}.logo{left:24px}.navright{right:24px}.wrap{padding:0 24px}section{padding:110px 0}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Website Maker","url":"https://websitemaker.me/","email":"alexis-sites@muse.ai","areaServed":"Montréal"}</script>
 </head><body>
-<button class="lang" id="langBtn" type="button">FR | EN</button>
-<nav class="topnav" id="topnav"><a href="agence-web-montreal.html">Agence web</a><a href="agence-ia-montreal.html">Agence IA</a><a href="creation-site-web-montreal.html">Services</a><a href="boutique-en-ligne.html">E-commerce</a><a href="agent-vocal-ia.html">Agent vocal IA</a><a href="automatisation-ia.html">Automatisation IA</a><a href="marketing-numerique.html">Marketing</a><a href="realisations.html">Réalisations</a><a href="prix.html">Prix</a><a href="evaluation.html">Évaluation</a><a href="contact.html">Contact</a></nav>
-<header class="hero"><div class="wrap"><p class="eyebrow">Créateur de sites web · Montréal</p>
-<h1>Sites web,<br><span class="outline">agents vocaux IA,</span><br>à Montréal.</h1>
-<p class="lead">Website Maker conçoit des sites immersifs, des sites e-commerce et des réceptionnistes IA pour les commerces locaux. Évaluation gratuite, prix affichés dès 149 $, site prêt en moins de deux jours.</p>
-<a class="cta" href="evaluation.html">Demander mon évaluation gratuite →</a></div></header>
-<div class="marquee" aria-hidden="true"><div class="track" id="mq1"></div></div>
-<section><div class="wrap reveal"><p class="num">Réalisations</p><h2>Des exemples<br>qui défilent</h2>
-<p class="sub">Concepts démo par métier, styles visiblement différents. Des exemples, pas des promesses.</p></div>
-<div class="exscroll"><div class="extrack" id="exTrack"></div></div></section>
-<section><div class="wrap reveal"><p class="num">Services</p><h2>Agence web<br>et agence IA</h2><div class="rows" id="serviceRows"></div></div></section>
-<section><div class="wrap reveal"><p class="num">Intelligence artificielle</p><h2>Des agents IA<br>qui travaillent pour toi</h2>
-<p class="sub">Chatbots branchés sur tes données, agent vocal 24/7, agent de vente, automatisation et SEO IA pour apparaître dans ChatGPT, Gemini et Perplexity. En français et en anglais, Loi 25 respectée.</p>
-<div class="grid" id="aiGrid"></div></div></section>
-<section><div class="wrap reveal"><p class="num">Méthode</p><h2>Un projet mené<br>étape par étape</h2><div class="grid">
-<div class="card"><p class="num">01</p><h3>Évaluation gratuite</h3><p>Tu décris ton commerce et ton projet, on te revient avec un plan clair et un prix exact.</p></div>
-<div class="card"><p class="num">02</p><h3>Design et contenu</h3><p>Maquette immersive dans ton style, textes, photos et prix, approuvés par toi avant la mise en ligne.</p></div>
-<div class="card"><p class="num">03</p><h3>Mise en ligne</h3><p>Site prêt en moins de deux jours, déclaré à Google et Bing, compteur de visites inclus.</p></div>
-<div class="card"><p class="num">04</p><h3>Clients et suivi</h3><p>SEO local, marketing, réseaux sociaux et automatisations pour transformer les visites en clients.</p></div>
-</div></div></section>
-<section><div class="wrap reveal"><p class="num">Commerces locaux</p><h2>Plus de clients,<br>moins de tâches</h2></div>
-<div class="marquee" aria-hidden="true"><div class="track" id="mq2" style="animation-direction:reverse"></div></div></section>
-<section><div class="wrap reveal"><p class="num">FAQ</p><h2>Questions<br>fréquentes</h2>
-<details><summary>Combien coûte un site web?</summary><p>Dès 149 $ pour un commerce local, prix exact après l'évaluation gratuite. Refonte dès 49 $, e-commerce dès 249 $.</p></details>
-<details><summary>En combien de temps?</summary><p>Moins de deux jours pour un site de commerce local, quelques jours pour un agent IA.</p></details>
-<details><summary>Et si je n'aime pas le résultat?</summary><p>Tu vois le résultat avant de payer le solde. Évaluation gratuite, aucun engagement.</p></details>
-<details><summary>Tu fais aussi le marketing?</summary><p>Oui : publicité Google et Meta, SEO local, SEO IA, réseaux sociaux, logo et production photo/vidéo.</p></details>
+<div id="loader"><div class="ring"></div></div>
+<a class="logo" href="/">Website<br>Maker<small>Montréal</small></a>
+<div class="navright"><a class="pill" href="evaluation.html">Évaluation gratuite</a>
+<button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button></div>
+<div class="langside"><button id="frBtn" class="on" type="button">FR</button><button id="enBtn" type="button">EN</button></div>
+<div class="menu" id="menu"><button class="close" id="closeMenu" aria-label="Fermer">×</button>
+<a href="agence-web-montreal.html">Agence web</a><a href="agence-ia-montreal.html">Agence IA</a><a href="realisations.html">Réalisations</a><a href="prix.html">Prix</a><a href="evaluation.html">Évaluation</a><a href="contact.html">Contact</a>
+<div class="msocial"><a href="https://www.instagram.com/websitemaker.mtl" aria-label="Instagram">Instagram</a><a href="https://www.facebook.com/websitemaker.mtl" aria-label="Facebook">Facebook</a></div></div>
+
+<header class="hero"><div class="wrap">
+<h1>Maîtres de<br><span class="l2">la création</span></h1>
+<a class="pill" href="evaluation.html">Évaluation gratuite</a>
+</div><div class="scrollhint"><div class="mouse"></div>⌄</div></header>
+
+<section class="intro"><div class="wrap reveal">
+<h2 class="big">Agence web et IA<br>à Montréal</h2>
+<p>Website Maker conçoit des sites web, des sites e-commerce et des agents IA pour les commerces locaux de Montréal, en français et en anglais. Prix affichés dès 149 $, site prêt en moins de deux jours.</p>
 </div></section>
-<section class="final"><div class="wrap reveal"><p class="num">On commence?</p><h2>Parlons de<br>ton projet</h2>
-<a class="cta" href="evaluation.html">Demander mon évaluation gratuite →</a>
-<div class="social">
-<a href="https://www.instagram.com/websitemaker.mtl" aria-label="Instagram"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-<a href="https://www.facebook.com/websitemaker.mtl" aria-label="Facebook"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
-</div></div></section>
-<footer><div class="wrap">Website Maker · Montréal · <a href="mailto:alexis-sites@muse.ai">alexis-sites@muse.ai</a> · <a href="prix.html">Prix</a> · <a href="faq.html">FAQ</a> · <a href="a-propos.html">À propos</a></div></footer>
-<button class="chatbtn" id="chatBtn" type="button">Discuter avec un chatbot</button>
-<div class="chatpanel" id="chatPanel"><strong>Discuter avec un chatbot</strong><p id="chatOut" style="color:#b8b4aa;line-height:1.55">Bonjour! Pose ta question sur les prix, les délais ou les services.</p><input id="chatIn" type="text" placeholder="Écris ta question…"></div>
+
+<section><div class="wrap reveal"><h2 class="big">Réalisations</h2>
+<p class="sub">Quelques exemples de concepts démo en design web, e-commerce, marque et marketing.</p></div>
+<div class="pscroll"><div class="ptrack" id="ptrack"><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Menick Barber Shop</h3><p>Barbier — rendez-vous en un toucher</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Le Saint Louis</h3><p>Café — menu vivant et ambiance</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Rosa Fleuriste</h3><p>Fleuriste — bouquets et commande simple</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">En ligne</p><h3>Boutique e-commerce</h3><p>Catalogue, panier, paiement sécurisé</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Restaurant</h3><p>Menu mobile et réservation</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Gym</h3><p>Abonnements et cours en ligne</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Menick Barber Shop</h3><p>Barbier — rendez-vous en un toucher</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Le Saint Louis</h3><p>Café — menu vivant et ambiance</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Rosa Fleuriste</h3><p>Fleuriste — bouquets et commande simple</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">En ligne</p><h3>Boutique e-commerce</h3><p>Catalogue, panier, paiement sécurisé</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Restaurant</h3><p>Menu mobile et réservation</p></div></article><article class="pcard"><div class="pcard-in"><p class="ploc">Montréal</p><h3>Gym</h3><p>Abonnements et cours en ligne</p></div></article></div></div>
+<div class="wrap" style="margin-top:50px"><a class="pill" href="realisations.html">Toutes les réalisations</a></div></section>
+
+<section class="services"><div class="wrap reveal"><h2 class="big">Services</h2>
+<div class="svcgrid"><div class="svc"><p class="svc-label">Design</p><p class="svc-desc">Identité de marque, direction artistique, design visuel, UX/UI, motion design</p><div class="svc-line"></div><a href="strategie-de-marque.html">Découvrir — dès 79 $</a></div><div class="svc"><p class="svc-label">Code</p><p class="svc-desc">Sites web, e-commerce, applications, IA, performance et référencement technique</p><div class="svc-line"></div><a href="creation-site-web-montreal.html">Découvrir — dès 149 $</a></div><div class="svc"><p class="svc-label">Marque</p><p class="svc-desc">Stratégie de marque, positionnement, ton et identité visuelle complète</p><div class="svc-line"></div><a href="strategie-de-marque.html">Découvrir — dès 79 $</a></div><div class="svc"><p class="svc-label">Marketing</p><p class="svc-desc">Marketing numérique, SEO, publicité Google et Meta, photo et vidéo</p><div class="svc-line"></div><a href="marketing-numerique.html">Découvrir — dès 99 $/mois</a></div><div class="svc"><p class="svc-label">Solutions IA</p><p class="svc-desc">Chatbots, agents vocaux, agents de vente, automatisation et SEO IA</p><div class="svc-line"></div><a href="agence-ia-montreal.html">Découvrir — dès 69 $</a></div><div class="svc"><p class="svc-label">Réseaux sociaux</p><p class="svc-desc">Gestion Instagram, Facebook et TikTok, contenu et communauté</p><div class="svc-line"></div><a href="reseaux-sociaux.html">Découvrir — dès 99 $/mois</a></div></div>
+<div class="center"><a class="pill" href="prix.html">Voir tous les prix</a></div></div></section>
+
+<section class="clients"><div class="cloud"><span>Cafés</span><span>Barbiers</span><span>Fleuristes</span><span>Boutiques</span><span>Restaurants</span><span>Gyms</span><span>Garages</span><span>Salons</span><span>Boulangeries</span><span>Cliniques</span></div>
+<div class="wrap reveal"><h2 class="big">Des commerces<br>locaux, un seul<br>objectif : plus<br>de clients</h2></div></section>
+
+<section class="final"><div><h2>Parlons de<span class="l2">ton projet<span class="acc">.</span></span></h2>
+<div class="center"><a class="btn-orange" href="evaluation.html">Évaluation gratuite</a></div></div></section>
+
+<footer><div class="wrap"><div class="fgrid">
+<div><p class="flogo">Website Maker</p><p class="slogan">Agence web<br>Agence IA · Montréal</p>
+<div class="fsocial"><a href="https://www.instagram.com/websitemaker.mtl" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+<a href="https://www.facebook.com/websitemaker.mtl" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a></div></div>
+<nav><a href="agence-web-montreal.html">Agence web</a><a href="agence-ia-montreal.html">Agence IA</a><a href="realisations.html">Réalisations</a><a href="prix.html">Prix</a><a href="faq.html">FAQ</a><a href="a-propos.html">À propos</a></nav>
+<div class="contact"><p>MONTRÉAL · QUÉBEC</p><p><a href="mailto:alexis-sites@muse.ai">alexis-sites@muse.ai</a></p><p>Évaluation gratuite<br>Site prêt en moins de deux jours</p></div>
+</div><div class="fbottom"><span>Montréal, Québec</span><span>© 2026 Website Maker</span><span><a href="contact.html">Contact</a></span></div>
+</div></footer>
+
+<button class="chatbtn" id="chatBtn" type="button" aria-label="Discuter avec un chatbot"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg></button>
+<div class="chatpanel" id="chatPanel"><strong>Discuter avec un chatbot</strong><p id="chatOut" style="color:#d6d6d6;line-height:1.55">Bonjour! Pose ta question sur les prix, les délais ou les services.</p><input id="chatIn" type="text" placeholder="Écris ta question…"></div>
 <script>
-var words=['Sites web','E-commerce','Agent vocal IA','Automatisation IA','Marketing numérique','SEO local','SEO IA','Stratégie de marque','Réseaux sociaux','Chatbot IA','Montréal'];
-var seq=words.map(function(w){return '<span>'+w+'</span><span class="acc">✦</span>'}).join('');mq1.innerHTML=seq+seq;
-var trades=['Cafés','Barbiers','Fleuristes','Boutiques','Restaurants','Gyms','Garages','Salons','Boulangeries','Cliniques'];
-var seq2=trades.map(function(w){return '<span>'+w+'</span><span class="acc">·</span>'}).join('');mq2.innerHTML=seq2+seq2;
-var ex=[['Barbier','Menick Barber Shop','Style sombre et affirmé, rendez-vous en un toucher, prix clairs.'],['Café','Le Saint Louis','Chaleureux et lumineux, menu vivant, ambiance qui donne envie d\'entrer.'],['Fleuriste','Rosa Fleuriste','Élégant et coloré, bouquets mis en scène, commande simple.'],['E-commerce','Boutique en ligne','Catalogue, panier et paiement sécurisé, tunnel de conversion optimisé.'],['Restaurant','Menu et réservation','Menu mobile, réservation en ligne et agent vocal pour les appels.'],['Gym','Abonnements en ligne','Horaires, cours et inscription directe depuis le téléphone.']];
-var exHtml=ex.map(function(e){return '<article class="excard"><p class="num">'+e[0]+'</p><h3>'+e[1]+'</h3><p>'+e[2]+'</p><a href="realisations.html">Voir les réalisations →</a></article>'}).join('');
-exTrack.innerHTML=exHtml+exHtml;
-var services=[['Création de site web','Site immersif pour commerce local, mobile d\'abord, prêt en moins de deux jours.','dès 149 $','creation-site-web-montreal.html'],['Refonte de site web','Modernise ton site existant : design, vitesse, mobile et conversions.','dès 49 $','refonte-site-web.html'],['Site e-commerce','Catalogue, panier, paiement sécurisé et tunnel de conversion.','dès 249 $','boutique-en-ligne.html'],['Agent vocal IA','Réceptionniste IA 24/7 FR/EN : appels, qualification, rendez-vous.','dès 149 $ + 49 $/mois','agent-vocal-ia.html'],['Chatbot IA','Répond aux visiteurs jour et nuit et les dirige vers ton évaluation.','dès 99 $','chatbot-ia.html'],['Automatisation IA','Courriels, relances, formulaires et processus qui travaillent seuls.','dès 69 $','automatisation-ia.html'],['Marketing numérique','Publicité Google et Meta, réseaux sociaux et contenu mesuré.','dès 99 $/mois','marketing-numerique.html'],['SEO local et SEO IA','Visible sur Google et dans les réponses de ChatGPT, Gemini, Perplexity.','dès 79 $','seo-local-montreal.html'],['Stratégie de marque et logo','Identité visuelle cohérente sur ton site et tes réseaux.','dès 79 $','strategie-de-marque.html'],['Production photo et vidéo','Photos produits, vidéos d\'ambiance et reels.','dès 79 $','production-contenu.html']];
-serviceRows.innerHTML=services.map(function(s,i){return '<div class="row"><span class="n">'+String(i+1).padStart(2,'0')+'</span><div><h3><a href="'+s[3]+'" style="color:inherit">'+s[0]+'</a></h3><p>'+s[1]+'</p></div><span class="price">'+s[2]+'</span></div>'}).join('');
-var ai=[['Chatbot support 24/7','Réponses immédiates FR/EN, branché sur tes données approuvées.','dès 99 $'],['Agent de vente IA','Qualifie les prospects jusqu\'à la réservation.','dès 149 $'],['Appels téléphoniques IA','Rappels, confirmations, relances et appels manqués.','dès 149 $ + 49 $/mois'],['Assistant interne','Procédures, résumés et accueil des nouveaux employés.','dès 149 $'],['Traitement de documents','Factures et contrats lus et résumés par l\'IA.','dès 99 $'],['Formation IA','Ton équipe adopte l\'IA sur ses cas réels.','dès 79 $'],['Stratégie IA','Diagnostic et feuille de route, audit initial gratuit.','gratuit'],['SEO IA (GEO)','Visible dans ChatGPT, Gemini et Perplexity.','dès 99 $']];
-aiGrid.innerHTML=ai.map(function(a){return '<div class="card"><h3>'+a[0]+'</h3><p>'+a[1]+'</p><p class="price">'+a[2]+'</p></div>'}).join('');
-function onScroll(){topnav.classList.toggle('show',window.scrollY>40)}addEventListener('scroll',onScroll,{passive:true});onScroll();
+addEventListener('load',function(){setTimeout(function(){loader.style.opacity=0;setTimeout(function(){loader.remove()},650)},450)});
+burger.onclick=function(){menu.classList.add('open')};closeMenu.onclick=function(){menu.classList.remove('open')};
+frBtn.onclick=function(){frBtn.classList.add('on');enBtn.classList.remove('on');document.documentElement.lang='fr'};
+enBtn.onclick=function(){enBtn.classList.add('on');frBtn.classList.remove('on');document.documentElement.lang='en'};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.1});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 chatBtn.onclick=function(){chatPanel.classList.toggle('open')};
 chatIn.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var q=chatIn.value.toLowerCase();chatIn.value='';
-chatOut.textContent=/prix|coût|cout|combien/.test(q)?'Un site complet commence dès 149 $, refonte dès 49 $, e-commerce dès 249 $. Évaluation gratuite pour ton prix exact.':/délai|delai|temps|vite/.test(q)?'Ton site est prêt en moins de deux jours.':/vocal|téléphone|telephone|appel/.test(q)?'L\'agent vocal IA répond à tes appels 24/7, dès 149 $ + 49 $/mois.':/marketing|pub|instagram/.test(q)?'Marketing numérique dès 99 $/mois : publicité, SEO local, réseaux sociaux et contenu.':'Je peux t\'aider sur les prix, délais et services. Pour commencer, demande ton évaluation gratuite.';});
-var lang=localStorage.getItem('wm-lang')||'fr';
-langBtn.onclick=function(){lang=lang==='fr'?'en':'fr';localStorage.setItem('wm-lang',lang);langBtn.textContent=lang==='en'?'EN | FR':'FR | EN';document.documentElement.lang=lang;};
-if(lang==='en')langBtn.textContent='EN | FR';
+chatOut.textContent=/prix|coût|cout|combien/.test(q)?'Un site complet commence dès 149 $, refonte dès 49 $, e-commerce dès 249 $. Évaluation gratuite pour ton prix exact.':/délai|delai|temps|vite/.test(q)?'Ton site est prêt en moins de deux jours.':/vocal|téléphone|telephone|appel/.test(q)?'L\'agent vocal IA répond à tes appels 24/7, dès 149 $ + 49 $/mois.':'Je peux t\'aider sur les prix, délais et services. Pour commencer, demande ton évaluation gratuite.';});
 </script>
 <script data-goatcounter="https://websitemakermtl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
