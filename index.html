@@ -96,7 +96,7 @@ section{padding:80px 0}h2.big{font-size:11vw}.intro p{font-size:17px}
 <div class="msocial"><a href="https://www.instagram.com/websitemaker.mtl" aria-label="Instagram">Instagram</a><a href="https://www.facebook.com/websitemaker.mtl" aria-label="Facebook">Facebook</a></div></div>
 
 <header class="hero"><div class="wrap"><p style="font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(28px,4vw,54px);margin:0 0 8vh">Website Maker <span style="color:#ff7a1a">Montréal</span></p>
-<div class="herocard"></div><h1>Maîtres<br>de la<br><span class="l2">création</span></h1>
+<h1 style="color:#fff">Website<br>Maker</h1><p style="font-size:26px;font-weight:300;color:#d6d6d6">Maîtres de la création — agence web et IA à Montréal</p>
 <a class="pill" href="evaluation.html">Évaluation gratuite</a>
 </div><div class="scrollhint"><div class="mouse"></div>⌄</div></header>
 
@@ -154,17 +154,7 @@ chatIn.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var q=ch
 chatOut.textContent=/prix|coût|cout|combien/.test(q)?'Un site complet commence dès 149 $, refonte dès 49 $, e-commerce dès 249 $. Évaluation gratuite pour ton prix exact.':/délai|delai|temps|vite/.test(q)?'Ton site est prêt en moins de deux jours.':/vocal|téléphone|telephone|appel/.test(q)?'L\'agent vocal IA répond à tes appels 24/7, dès 149 $ + 49 $/mois.':'Je peux t\'aider sur les prix, délais et services. Pour commencer, demande ton évaluation gratuite.';});
 </script>
 <script data-goatcounter="https://websitemakermtl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
-<script>
-(function(){if(innerWidth<821||typeof Lenis==='undefined')return;
-var lenis=new Lenis({duration:1.15,smoothWheel:true,wheelMultiplier:1});
-function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
-lenis.on('scroll',function(e){var y=e.scroll;var hc=document.querySelector('.herocard');
-if(hc)hc.style.transform='translate(-50%,calc(-50% + '+(y*.15)+'px))';
-var pt=document.getElementById('ptrack');if(pt){var r=pt.parentElement.getBoundingClientRect();
-if(r.top<innerHeight&&r.bottom>0){pt.style.animation='none';pt.style.transform='translateX('+(-(innerHeight-r.top)*.45)+'px)'}}});
-})();
-</script><canvas id="trail" style="position:fixed;inset:0;pointer-events:none;z-index:80"></canvas>
+<canvas id="trail" style="position:fixed;inset:0;pointer-events:none;z-index:999"></canvas>
 <script>
 (function(){var c=document.getElementById('trail'),x=c.getContext('2d'),pts=[];
 function rs(){c.width=innerWidth;c.height=innerHeight}rs();addEventListener('resize',rs);
@@ -172,7 +162,7 @@ addEventListener('mousemove',function(e){pts.push({x:e.clientX,y:e.clientY,t:Dat
 (function draw(){x.clearRect(0,0,c.width,c.height);var now=Date.now();
 pts=pts.filter(function(p){return now-p.t<450});
 for(var i=1;i<pts.length;i++){var p=pts[i],q=pts[i-1],a=1-(now-p.t)/450;
-x.strokeStyle='rgba(255,122,26,'+(a*.55)+')';x.lineWidth=46*a;x.lineCap='round';x.lineJoin='round';
+x.strokeStyle='rgba(255,122,26,'+(a*.55)+')';x.lineWidth=60*a;x.lineCap='round';x.lineJoin='round';
 x.beginPath();x.moveTo(q.x,q.y);x.lineTo(p.x,p.y);x.stroke()}
 requestAnimationFrame(draw)})();})();
 </script><div id="robot" style="position:fixed;left:0;bottom:110px;z-index:85;width:74px;height:74px;pointer-events:none;transition:opacity .4s;opacity:0">
