@@ -167,21 +167,4 @@ chatIn.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var q=ch
 chatOut.textContent=/prix|coût|cout|combien/.test(q)?'Un site complet commence dès 149 $, refonte dès 49 $, e-commerce dès 249 $. Évaluation gratuite pour ton prix exact.':/délai|delai|temps|vite/.test(q)?'Ton site est prêt en moins de deux jours.':/vocal|téléphone|telephone|appel/.test(q)?'L\'agent vocal IA répond à tes appels 24/7, dès 149 $ + 49 $/mois.':'Je peux t\'aider sur les prix, délais et services. Pour commencer, demande ton évaluation gratuite.';});
 </script>
 <script data-goatcounter="https://websitemakermtl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<canvas id="trail" style="position:fixed;inset:0;pointer-events:none;z-index:999"></canvas>
-<script>
-(function(){var c=document.getElementById('trail'),x=c.getContext('2d'),pts=[];
-function rs(){c.width=innerWidth;c.height=innerHeight}rs();addEventListener('resize',rs);
-addEventListener('mousemove',function(e){pts.push({x:e.clientX,y:e.clientY,t:Date.now()})});
-(function draw(){x.clearRect(0,0,c.width,c.height);var now=Date.now();
-pts=pts.filter(function(p){return now-p.t<450});
-for(var i=1;i<pts.length;i++){var p=pts[i],q=pts[i-1],a=1-(now-p.t)/450;
-x.strokeStyle='rgba(255,122,26,'+(a*.55)+')';x.lineWidth=60*a;x.lineCap='round';x.lineJoin='round';
-x.beginPath();x.moveTo(q.x,q.y);x.lineTo(p.x,p.y);x.stroke()}
-requestAnimationFrame(draw)})();})();
-</script><div id="robot" style="position:fixed;left:0;bottom:110px;z-index:85;width:74px;height:74px;pointer-events:none;transition:opacity .4s;opacity:0">
-<svg viewBox="0 0 100 100"><rect x="22" y="30" width="56" height="46" rx="14" fill="#ff7a1a"/><circle cx="40" cy="50" r="6" fill="#111"/><circle cx="60" cy="50" r="6" fill="#111"/><rect x="40" y="64" width="20" height="4" rx="2" fill="#111"/><line x1="50" y1="30" x2="50" y2="16" stroke="#ff7a1a" stroke-width="5"/><circle cx="50" cy="12" r="6" fill="#fff"/></svg></div>
-<script>
-(function(){var r=document.getElementById('robot');
-addEventListener('scroll',function(){var y=scrollY;r.style.opacity=y>300?1:0;
-r.style.transform='translateX('+((y*.35)%(innerWidth-90))+'px) translateY('+(Math.sin(y/90)*14)+'px) rotate('+(Math.sin(y/140)*10)+'deg)'},{passive:true});})();
-</script></body></html>
+</body></html>
