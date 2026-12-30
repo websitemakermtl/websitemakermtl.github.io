@@ -93,7 +93,20 @@ section{padding:80px 0}h2.big{font-size:11vw}.intro p{font-size:17px}
 <div class="langside"><button id="frBtn" class="on" type="button">FR</button><button id="enBtn" type="button">EN</button></div>
 <div class="menu" id="menu"><button class="close" id="closeMenu" aria-label="Fermer">×</button>
 <a href="agence-web-montreal.html">Agence web</a><a href="agence-ia-montreal.html">Agence IA</a><a href="realisations.html">Réalisations</a><a href="prix.html">Prix</a><a href="evaluation.html">Évaluation</a><a href="contact.html">Contact</a>
-<div class="msocial"><a href="https://www.instagram.com/websitemaker.mtl" aria-label="Instagram">Instagram</a><a href="https://www.facebook.com/websitemaker.mtl" aria-label="Facebook">Facebook</a></div></div>
+<div id="menuPreview" style="position:absolute;right:8vw;top:50%;transform:translateY(-50%) rotate(-3deg);width:420px;height:300px;border-radius:28px;overflow:hidden;display:none;box-shadow:0 30px 80px rgba(0,0,0,.35);transition:transform .35s">
+<div id="menuTrack" style="display:flex;height:100%;animation:fastslide 3.2s linear infinite">
+<div style="flex:none;width:420px;background:linear-gradient(140deg,#ff7a1a,#7a2e00);display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:40px;color:#fff">MENICK</div>
+<div style="flex:none;width:420px;background:linear-gradient(140deg,#ffb347,#8a4b00);display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:40px;color:#fff">SAINT LOUIS</div>
+<div style="flex:none;width:420px;background:linear-gradient(140deg,#ff5e3a,#5e1500);display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:40px;color:#fff">ROSA</div>
+<div style="flex:none;width:420px;background:linear-gradient(140deg,#ffd23f,#8a6d00);display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:40px;color:#111">E-COMMERCE</div>
+</div></div>
+<style>@keyframes fastslide{to{transform:translateX(-1680px)}}</style>
+<script>
+(function(){var p=document.getElementById('menuPreview');
+document.querySelectorAll('.menu a').forEach(function(a){
+a.addEventListener('mouseenter',function(){p.style.display='block';p.style.transform='translateY(-50%) rotate(2deg) scale(1.03)'});
+a.addEventListener('mouseleave',function(){p.style.display='none'})});})();
+</script><div class="msocial"><a href="https://www.instagram.com/websitemaker.mtl" aria-label="Instagram">Instagram</a><a href="https://www.facebook.com/websitemaker.mtl" aria-label="Facebook">Facebook</a></div></div>
 
 <header class="hero"><div class="wrap"><p style="font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(28px,4vw,54px);margin:0 0 8vh">Website Maker <span style="color:#ff7a1a">Montréal</span></p>
 <h1 style="color:#fff">Website<br>Maker</h1><p style="font-size:26px;font-weight:300;color:#d6d6d6">Maîtres de la création — agence web et IA à Montréal</p>
