@@ -1387,5 +1387,22 @@ if (document.readyState === "loading")
 else setTimeout(initHeroForm, 60);
 </script>
 <script data-goatcounter="https://websitemakermtl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+.wm-topnav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;gap:26px;justify-content:center;flex-wrap:wrap;padding:18px 16px;opacity:0;transform:translateY(-14px);pointer-events:none;transition:opacity .5s ease,transform .5s ease;background:linear-gradient(180deg,rgba(5,6,10,.85),transparent)}
+.wm-topnav.show{opacity:1;transform:none;pointer-events:auto}
+.wm-topnav a{color:#ff7a1a;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.02em;background:none;border:0;padding:0}
+.wm-topnav a:hover{color:#fff}
+@media(max-width:760px){.wm-topnav{gap:14px}.wm-topnav a{font-size:13px}}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+<nav class="wm-topnav" id="wmTopnav"><a href="creation-site-web-montreal.html">Services</a><a href="boutique-en-ligne.html">E-commerce</a><a href="agent-vocal-ia.html">Agent vocal IA</a><a href="automatisation-ia.html">Automatisation IA</a><a href="marketing-numerique.html">Marketing</a><a href="realisations.html">Réalisations</a><a href="prix.html">Prix</a><a href="evaluation.html">Évaluation</a><a href="contact.html">Contact</a></nav><script>
+(function(){var n=document.getElementById('wmTopnav');
+function on(){n.classList.toggle('show',window.scrollY>40);}
+window.addEventListener('scroll',on,{passive:true});on();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in');});},{threshold:.12});
+document.querySelectorAll('.sec,.wm-card,.wm-excard,.chapter').forEach(function(el){el.classList.add('reveal');io.observe(el);});
+})();
+</script>
 </body>
 </html>
