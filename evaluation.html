@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Évaluation gratuite de projet web à Montréal — Website Maker</title><meta name="description" content="Demande une évaluation gratuite : site web, boutique en ligne, agent vocal IA ou automatisation pour ton commerce à Montréal. Prix clair, délai de moins de deux jours pour un site.">
+<title>Évaluation gratuite de projet web à Montréal — Website Maker</title><meta name="description" content="Demande une évaluation gratuite : site web, site e-commerce, agent vocal IA ou automatisation pour ton commerce à Montréal. Prix clair, délai de moins de deux jours pour un site.">
 <link rel="canonical" href="https://websitemaker.me/evaluation.html"><meta name="robots" content="index, follow">
 <link rel="icon" href="favicon-transparent-512.png"><style>
 *{box-sizing:border-box}body{margin:0;background:#0a0a09;color:#f4f2ec;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
@@ -36,8 +36,8 @@ details{border-top:1px solid #33322c;padding:16px 0}summary{cursor:pointer;font-
 <label>Ton adresse de courriel *<input name="courriel" type="email" required autocomplete="email"></label>
 <label>Type de projet
 <select name="type"><option>Site web pour mon commerce</option><option>Refonte de mon site actuel</option>
-<option>Boutique en ligne</option><option>Agent vocal IA / réceptionniste IA</option>
-<option>Chatbot et automatisation IA</option><option>Site + agent vocal + automatisation</option></select></label>
+<option>Site e-commerce</option><option>Agent vocal IA / réceptionniste IA</option>
+<option>Chatbot et automatisation IA</option><option>Site + agent vocal + automatisation</option><option>Stratégie de marque et logo</option><option>Réseaux sociaux et contenu</option><option>Marketing numérique et publicité</option><option>Production photo et vidéo</option></select></label>
 <label>Budget envisagé
 <select name="budget"><option>Moins de 500 $</option><option>500 $ à 1 000 $</option>
 <option>1 000 $ à 2 500 $</option><option>Plus de 2 500 $</option><option>Je ne sais pas encore</option></select></label>
@@ -53,12 +53,10 @@ document.getElementById('evalForm').addEventListener('submit',function(e){
  data._subject='Évaluation gratuite — '+(data.commerce||data.prenom||'nouvelle demande');
  data._template='table';data._captcha='false';
  fetch('https://formsubmit.co/ajax/alexis-sites@muse.ai',{method:'POST',
-  headers:{'Content-Type':'application/json','Accept':'application/json'},
-  body:JSON.stringify(data)})
+  headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
  .then(function(r){return r.json();})
  .then(function(){f.innerHTML='<h2>Demande envoyée ✓</h2><p>Merci ! Je te reviens très vite avec ton évaluation gratuite.</p>';})
- .catch(function(){btn.disabled=false;btn.textContent='Envoyer ma demande →';
-  alert("L'envoi a échoué, réessaie ou écris à alexis-sites@muse.ai");});
+ .catch(function(){btn.disabled=false;btn.textContent='Envoyer ma demande →';alert("L'envoi a échoué, réessaie ou écris à alexis-sites@muse.ai");});
 });
 </script>
 
