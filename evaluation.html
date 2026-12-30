@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Évaluation gratuite de projet web à Montréal — Website Maker</title><meta name="description" content="Demande une évaluation gratuite : site web, boutique en ligne, agent vocal IA ou automatisation pour ton commerce à Montréal. Prix clair, délai de moins de deux jours pour un site.">
+<link rel="canonical" href="https://websitemaker.me/evaluation.html"><meta name="robots" content="index, follow">
+<link rel="icon" href="favicon-transparent-512.png"><style>
+*{box-sizing:border-box}body{margin:0;background:#0a0a09;color:#f4f2ec;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:#d8ff3e}header,main,footer{max-width:980px;margin:auto;padding:28px 22px}
+nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center}nav a{color:#f4f2ec;text-decoration:none;font-weight:700}
+.logo{font-weight:900;letter-spacing:.08em;margin-right:auto}
+h1{font-size:clamp(38px,7vw,72px);line-height:.98;margin:48px 0 18px}h2{font-size:30px;margin:44px 0 14px}
+p,li{color:#c9c6bd;line-height:1.65;font-size:17px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{border:1px solid #33322c;border-radius:18px;padding:22px;background:rgba(255,255,255,.03)}.card h3{margin-top:0}
+.btn{display:inline-block;background:#d8ff3e;color:#0a0a09;padding:14px 22px;border-radius:999px;font-weight:900;text-decoration:none;margin:10px 8px 10px 0}
+.btn2{display:inline-block;border:1px solid #55534a;color:#f4f2ec;padding:13px 21px;border-radius:999px;font-weight:800;text-decoration:none}
+label{display:block;font-weight:700;margin:18px 0 7px}input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #44423a;background:#141412;color:#f4f2ec;font-size:16px}
+button{background:#d8ff3e;color:#0a0a09;border:0;padding:15px 24px;border-radius:999px;font-weight:900;font-size:16px;cursor:pointer;margin-top:22px}
+.num{color:#d8ff3e;font-weight:900;letter-spacing:.12em;font-size:13px}footer{border-top:1px solid #2b2a25;color:#9d9a90}
+details{border-top:1px solid #33322c;padding:16px 0}summary{cursor:pointer;font-weight:800;font-size:18px}
+</style></head><body>
+<header><nav><a class="logo" href="/">WEBSITEMAKER.ME</a>
+<a href="/#services">Services</a><a href="agent-vocal-ia.html">Agent vocal IA</a>
+<a href="automatisation-ia.html">Automatisation IA</a><a href="evaluation.html">Évaluation gratuite</a></nav></header>
+<main><h1>Demander une évaluation gratuite.</h1><p>Décris ton projet et je l'analyse pour te donner un prix clair, un délai réaliste et les automatisations qui te rapporteront le plus. Réponse rapide, aucun engagement.</p>
+<h2>Comment ça marche</h2>
+<div class="grid">
+<article class="card"><p class="num">01</p><h3>Tu décris ton projet</h3><p>Quelques informations suffisent pour démarrer, environ 1 minute.</p></article>
+<article class="card"><p class="num">02</p><h3>Je l'analyse</h3><p>Je regarde ton commerce, tes concurrents et ce qui te rapportera le plus.</p></article>
+<article class="card"><p class="num">03</p><h3>On en discute</h3><p>Tu reçois mon évaluation, un prix clair et un délai. Sans engagement.</p></article>
+</div>
+<h2>Tes informations</h2>
+<form id="evalForm">
+<label>Prénom *<input name="prenom" required autocomplete="given-name"></label>
+<label>Nom<input name="nom" autocomplete="family-name"></label>
+<label>Commerce<input name="commerce" placeholder="Ex. Café du coin, barbier, boutique…"></label>
+<label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label>
+<label>Ton adresse de courriel *<input name="courriel" type="email" required autocomplete="email"></label>
+<label>Type de projet
+<select name="type"><option>Site web pour mon commerce</option><option>Refonte de mon site actuel</option>
+<option>Boutique en ligne</option><option>Agent vocal IA / réceptionniste IA</option>
+<option>Chatbot et automatisation IA</option><option>Site + agent vocal + automatisation</option></select></label>
+<label>Budget envisagé
+<select name="budget"><option>Moins de 500 $</option><option>500 $ à 1 000 $</option>
+<option>1 000 $ à 2 500 $</option><option>Plus de 2 500 $</option><option>Je ne sais pas encore</option></select></label>
+<label>Décris ton projet en quelques mots *<textarea name="projet" rows="5" required placeholder="Ton commerce, ce que tu veux, tes délais…"></textarea></label>
+<button type="submit">Envoyer ma demande →</button>
+<p>En envoyant, ton courriel s'ouvre avec la demande déjà remplie, adressée à alexis-sites@muse.ai. Aucune information n'est vendue ni partagée.</p>
+</form>
+<script>
+document.getElementById('evalForm').addEventListener('submit',function(e){
+ e.preventDefault();var f=new FormData(e.target),l=[];
+ ['prenom','nom','commerce','tel','courriel','type','budget','projet'].forEach(function(k){
+   if(f.get(k))l.push(k+' : '+f.get(k));});
+ location.href='mailto:alexis-sites@muse.ai?subject='+
+  encodeURIComponent('Évaluation gratuite — '+(f.get('commerce')||f.get('prenom')))+
+  '&body='+encodeURIComponent(l.join('\n'));
+});
+</script>
+
+<p><a class="btn" href="evaluation.html">Obtenir une évaluation gratuite →</a>
+<a class="btn2" href="mailto:alexis-sites@muse.ai">alexis-sites@muse.ai</a></p></main>
+<footer>Website Maker — créateur de sites web à Montréal · <a href="https://www.instagram.com/websitemaker.mtl/">@websitemaker.mtl</a></footer>
+<script data-goatcounter="https://websitemakermtl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
