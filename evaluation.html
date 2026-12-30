@@ -43,21 +43,27 @@ details{border-top:1px solid #33322c;padding:16px 0}summary{cursor:pointer;font-
 <option>1 000 $ à 2 500 $</option><option>Plus de 2 500 $</option><option>Je ne sais pas encore</option></select></label>
 <label>Décris ton projet en quelques mots *<textarea name="projet" rows="5" required placeholder="Ton commerce, ce que tu veux, tes délais…"></textarea></label>
 <button type="submit">Envoyer ma demande →</button>
-<p>En envoyant, ton courriel s'ouvre avec la demande déjà remplie, adressée à alexis-sites@muse.ai. Aucune information n'est vendue ni partagée.</p>
+<p>Ta demande m'est envoyée directement, tu n'as rien d'autre à faire. Aucune information n'est vendue ni partagée.</p>
 </form>
 <script>
 document.getElementById('evalForm').addEventListener('submit',function(e){
- e.preventDefault();var f=new FormData(e.target),l=[];
- ['prenom','nom','commerce','tel','courriel','type','budget','projet'].forEach(function(k){
-   if(f.get(k))l.push(k+' : '+f.get(k));});
- location.href='mailto:alexis-sites@muse.ai?subject='+
-  encodeURIComponent('Évaluation gratuite — '+(f.get('commerce')||f.get('prenom')))+
-  '&body='+encodeURIComponent(l.join('\n'));
+ e.preventDefault();var f=e.target,btn=f.querySelector('button');
+ btn.disabled=true;btn.textContent='Envoi en cours…';
+ var data={};new FormData(f).forEach(function(v,k){data[k]=v;});
+ data._subject='Évaluation gratuite — '+(data.commerce||data.prenom||'nouvelle demande');
+ data._template='table';data._captcha='false';
+ fetch('https://formsubmit.co/ajax/alexis-sites@muse.ai',{method:'POST',
+  headers:{'Content-Type':'application/json','Accept':'application/json'},
+  body:JSON.stringify(data)})
+ .then(function(r){return r.json();})
+ .then(function(){f.innerHTML='<h2>Demande envoyée ✓</h2><p>Merci ! Je te reviens très vite avec ton évaluation gratuite.</p>';})
+ .catch(function(){btn.disabled=false;btn.textContent='Envoyer ma demande →';
+  alert("L'envoi a échoué, réessaie ou écris à alexis-sites@muse.ai");});
 });
 </script>
 
 <p><a class="btn" href="evaluation.html">Obtenir une évaluation gratuite →</a>
-<a class="btn2" href="mailto:alexis-sites@muse.ai">alexis-sites@muse.ai</a></p></main>
+<a class="btn2" href="contact.html">Nous contacter</a></p></main>
 <footer>Website Maker — créateur de sites web à Montréal · <a href="https://www.instagram.com/websitemaker.mtl/">@websitemaker.mtl</a></footer>
 <script data-goatcounter="https://websitemakermtl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
