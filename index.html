@@ -93,7 +93,7 @@ section{padding:80px 0}h2.big{font-size:11vw}.intro p{font-size:17px}
 <a href="agence-web-montreal.html">Agence web</a><a href="agence-ia-montreal.html">Agence IA</a><a href="realisations.html">Réalisations</a><a href="prix.html">Prix</a><a href="evaluation.html">Évaluation</a><a href="contact.html">Contact</a>
 <div class="msocial"><a href="https://www.instagram.com/websitemaker.mtl" aria-label="Instagram">Instagram</a><a href="https://www.facebook.com/websitemaker.mtl" aria-label="Facebook">Facebook</a></div></div>
 
-<header class="hero"><div class="wrap">
+<header class="hero"><div class="wrap"><p style="font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(28px,4vw,54px);margin:0 0 8vh">Website Maker <span style="color:#ff7a1a">Montréal</span></p>
 <div class="herocard"></div><h1>Maîtres<br>de la<br><span class="l2">création</span></h1>
 <a class="pill" href="evaluation.html">Évaluation gratuite</a>
 </div><div class="scrollhint"><div class="mouse"></div>⌄</div></header>
@@ -140,11 +140,14 @@ chatIn.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var q=ch
 chatOut.textContent=/prix|coût|cout|combien/.test(q)?'Un site complet commence dès 149 $, refonte dès 49 $, e-commerce dès 249 $. Évaluation gratuite pour ton prix exact.':/délai|delai|temps|vite/.test(q)?'Ton site est prêt en moins de deux jours.':/vocal|téléphone|telephone|appel/.test(q)?'L\'agent vocal IA répond à tes appels 24/7, dès 149 $ + 49 $/mois.':'Je peux t\'aider sur les prix, délais et services. Pour commencer, demande ton évaluation gratuite.';});
 </script>
 <script data-goatcounter="https://websitemakermtl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
 <script>
-(function(){var y=scrollY,ty=scrollY,raf=false;
-addEventListener('wheel',function(e){if(innerWidth<821)return;e.preventDefault();ty=Math.max(0,Math.min(document.body.scrollHeight-innerHeight,ty+e.deltaY));if(!raf){raf=true;requestAnimationFrame(step)}},{passive:false});
-function step(){y+=(ty-y)*.085;scrollTo(0,y);var hc=document.querySelector('.herocard');if(hc)hc.style.transform='translate(-50%,calc(-50% + '+(y*.18)+'px)) scale('+(1+Math.min(y/4000,.12))+')';
-var pt=document.getElementById('ptrack');if(pt){var r=pt.parentElement.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){pt.style.animation='none';pt.style.transform='translateX('+(-(innerHeight-r.top)*.55)+'px)'}}
-if(Math.abs(ty-y)>.5)requestAnimationFrame(step);else raf=false}
-addEventListener('scroll',function(){if(!raf){y=ty=scrollY}},{passive:true});})();
+(function(){if(innerWidth<821||typeof Lenis==='undefined')return;
+var lenis=new Lenis({duration:1.15,smoothWheel:true,wheelMultiplier:1});
+function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
+lenis.on('scroll',function(e){var y=e.scroll;var hc=document.querySelector('.herocard');
+if(hc)hc.style.transform='translate(-50%,calc(-50% + '+(y*.15)+'px))';
+var pt=document.getElementById('ptrack');if(pt){var r=pt.parentElement.getBoundingClientRect();
+if(r.top<innerHeight&&r.bottom>0){pt.style.animation='none';pt.style.transform='translateX('+(-(innerHeight-r.top)*.45)+'px)'}}});
+})();
 </script></body></html>
