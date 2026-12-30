@@ -423,6 +423,14 @@
     </div>
   </header>
 
+<style>
+.wm-marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;white-space:nowrap}
+.wm-marquee-track{display:inline-block;animation:wmScroll 28s linear infinite;font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(22px,4vw,40px);letter-spacing:.04em}
+.wm-marquee-track span{margin:0 18px}.wm-marquee-track .acc{color:var(--accent)}
+@keyframes wmScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.wm-marquee-track{animation:none}}
+</style>
+<div class="wm-marquee" aria-hidden="true"><div class="wm-marquee-track"><span>Sites web</span><span class="acc">✦</span><span>E-commerce</span><span class="acc">✦</span><span>Agent vocal IA</span><span class="acc">✦</span><span>Automatisation IA</span><span class="acc">✦</span><span>Marketing numérique</span><span class="acc">✦</span><span>SEO local</span><span class="acc">✦</span><span>Stratégie de marque</span><span class="acc">✦</span><span>Réseaux sociaux</span><span class="acc">✦</span><span>Chatbot IA</span><span class="acc">✦</span><span>Montréal</span><span class="acc">✦</span><span>Sites web</span><span class="acc">✦</span><span>E-commerce</span><span class="acc">✦</span><span>Agent vocal IA</span><span class="acc">✦</span><span>Automatisation IA</span><span class="acc">✦</span><span>Marketing numérique</span><span class="acc">✦</span><span>SEO local</span><span class="acc">✦</span><span>Stratégie de marque</span><span class="acc">✦</span><span>Réseaux sociaux</span><span class="acc">✦</span><span>Chatbot IA</span><span class="acc">✦</span><span>Montréal</span><span class="acc">✦</span></div></div>
   <!-- DESCENT : chapitres épinglés, la forme Higgsfield tourne au centre -->
   <div class="descent" id="descente">
     <div class="stage" id="stage">
@@ -452,6 +460,25 @@
   </div>
 
 
+<style>
+.wm-exscroll{overflow:hidden;padding:10px 0 26px}
+.wm-extrack{display:flex;gap:18px;width:max-content;animation:wmEx 36s linear infinite}
+.wm-exscroll:hover .wm-extrack{animation-play-state:paused}
+@keyframes wmEx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.wm-excard{width:min(340px,78vw);border:1px solid var(--line);border-radius:22px;padding:26px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.01))}
+.wm-excard h3{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:30px;margin:8px 0}
+.wm-excard p{color:var(--muted);line-height:1.55}
+@media (prefers-reduced-motion:reduce){.wm-extrack{animation:none}}
+</style>
+<section class="sec" id="exemples-scroll">
+    <div class="wrap"><div class="sec-head"><p class="wm-num">RÉALISATIONS</p>
+    <h2 class="big display">Des exemples<br><span class="outline">qui défilent</span></h2></div></div>
+    <div class="wm-exscroll"><div class="wm-extrack"><article class="wm-excard"><p class="wm-num">BARBIER</p><h3>Menick Barber Shop</h3><p>Style sombre et affirmé, rendez-vous en un toucher, prix clairs.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">CAFÉ</p><h3>Le Saint Louis</h3><p>Chaleureux et lumineux, menu vivant, ambiance qui donne envie d'entrer.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">FLEURISTE</p><h3>Rosa Fleuriste</h3><p>Élégant et coloré, bouquets mis en scène, commande simple.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">E-COMMERCE</p><h3>Boutique en ligne</h3><p>Catalogue, panier et paiement sécurisé, tunnel de conversion optimisé.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">RESTAURANT</p><h3>Menu et réservation</h3><p>Menu mobile, réservation en ligne et agent vocal pour les appels.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">GYM</p><h3>Abonnements en ligne</h3><p>Horaires, cours et inscription directe depuis le téléphone.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">BARBIER</p><h3>Menick Barber Shop</h3><p>Style sombre et affirmé, rendez-vous en un toucher, prix clairs.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">CAFÉ</p><h3>Le Saint Louis</h3><p>Chaleureux et lumineux, menu vivant, ambiance qui donne envie d'entrer.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">FLEURISTE</p><h3>Rosa Fleuriste</h3><p>Élégant et coloré, bouquets mis en scène, commande simple.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">E-COMMERCE</p><h3>Boutique en ligne</h3><p>Catalogue, panier et paiement sécurisé, tunnel de conversion optimisé.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">RESTAURANT</p><h3>Menu et réservation</h3><p>Menu mobile, réservation en ligne et agent vocal pour les appels.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article><article class="wm-excard"><p class="wm-num">GYM</p><h3>Abonnements en ligne</h3><p>Horaires, cours et inscription directe depuis le téléphone.</p><p><a href="realisations.html">Voir les réalisations →</a></p></article></div></div>
+  </section>
+<section class="sec" id="confiance" style="padding-top:2vh">
+    <div class="wrap"><p class="wm-num" style="text-align:center">DES COMMERCES LOCAUX, UN SEUL OBJECTIF : PLUS DE CLIENTS</p></div>
+    <div class="wm-marquee" aria-hidden="true"><div class="wm-marquee-track" style="animation-duration:22s"><span>Cafés</span><span class="acc">·</span><span>Barbiers</span><span class="acc">·</span><span>Fleuristes</span><span class="acc">·</span><span>Boutiques</span><span class="acc">·</span><span>Restaurants</span><span class="acc">·</span><span>Gyms</span><span class="acc">·</span><span>Garages</span><span class="acc">·</span><span>Salons</span><span class="acc">·</span><span>Boulangeries</span><span class="acc">·</span><span>Cliniques</span><span class="acc">·</span><span>Cafés</span><span class="acc">·</span><span>Barbiers</span><span class="acc">·</span><span>Fleuristes</span><span class="acc">·</span><span>Boutiques</span><span class="acc">·</span><span>Restaurants</span><span class="acc">·</span><span>Gyms</span><span class="acc">·</span><span>Garages</span><span class="acc">·</span><span>Salons</span><span class="acc">·</span><span>Boulangeries</span><span class="acc">·</span><span>Cliniques</span><span class="acc">·</span></div></div>
+  </section>
   <!-- TALENTS -->
   <section id="talents" class="sec">
     <div class="wrap">
@@ -496,10 +523,13 @@
       <div class="wm-grid">
         <article class="wm-card"><p class="wm-num">CRÉATION</p><h3>Site pour commerce local</h3><p>Café, barbier, fleuriste, boutique, restaurant, gym : un site mobile immersif qui présente tes produits, tes prix, tes horaires et te fait recevoir des demandes.</p></article>
         <article class="wm-card"><p class="wm-num">REFONTE</p><h3>Refonte de site existant</h3><p>Ton site actuel a l'air vieux ou ne vend pas ? On le refait au niveau des meilleurs, sans perdre ton domaine ni ton contenu.</p></article>
-        <article class="wm-card"><p class="wm-num">BOUTIQUE</p><h3>Boutique en ligne</h3><p>Tes produits mis en scène comme un flux, commande simple, paiement en ligne. Zéro friction entre l'envie et l'achat.</p></article>
+        <article class="wm-card"><p class="wm-num">BOUTIQUE</p><h3>Site e-commerce</h3><p>Plateforme de vente en ligne professionnelle : catalogue, fiches produits, panier, paiement sécurisé et tunnel de conversion optimisé.</p></article>
         <article class="wm-card"><p class="wm-num">AGENT VOCAL IA</p><h3>Réceptionniste IA 24/7</h3><p>Un agent vocal qui répond à tes clients, qualifie les demandes, prend les rendez-vous et te transmet l'essentiel. Essaie la démo vocale sur cette page, en bas à droite. <a href="agent-vocal-ia.html">Voir l'agent vocal IA →</a></p></article>
         <article class="wm-card"><p class="wm-num">AUTOMATISATION</p><h3>Chatbot et automatisations</h3><p>Réponses automatiques aux questions fréquentes, demandes envoyées par courriel, rappels et suivis sans que tu aies à y penser. <a href="automatisation-ia.html">Voir l'automatisation IA →</a></p></article>
         <article class="wm-card"><p class="wm-num">VISIBILITÉ</p><h3>Google et SEO local</h3><p>Site déclaré à Google et Bing, sitemap, titres optimisés pour ton métier à Montréal, compteur de visites inclus.</p></article>
+      <article class="wm-card"><p class="wm-num">MARKETING</p><h3>Marketing numérique</h3><p>Publicité Google et Meta, SEO local, réseaux sociaux et contenu : on amène des clients de ton quartier, et on mesure les résultats. <a href="marketing-numerique.html">Voir le marketing numérique →</a></p></article>
+        <article class="wm-card"><p class="wm-num">MARQUE</p><h3>Stratégie de marque et logo</h3><p>Identité visuelle, logo, couleurs et ton : une image cohérente partout. <a href="strategie-de-marque.html">Voir la marque →</a></p></article>
+        <article class="wm-card"><p class="wm-num">CONTENU</p><h3>Production photo et vidéo</h3><p>Photos produits, vidéos d'ambiance et reels pour ton site et tes réseaux. <a href="production-contenu.html">Voir le contenu →</a></p></article>
       </div>
     </div>
   </section>
@@ -531,6 +561,10 @@
     <div id="voicePanel" role="dialog" aria-label="Agent vocal Website Maker">
       <strong>Agent vocal Website Maker</strong>
       <p id="voiceText">Bonjour ! Je suis l'agent vocal de Website Maker. Pose-moi une question sur les prix, les délais ou les services, ou touche un sujet ci-dessous.</p>
+      <div style="display:flex;gap:8px;margin-top:12px">
+        <input id="voiceInput" type="text" placeholder="Écris ta question…" style="flex:1;padding:11px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink)">
+        <button id="voiceSend" type="button" style="border:0;border-radius:999px;padding:11px 16px;background:var(--accent);font-weight:800;cursor:pointer">→</button>
+      </div>
       <div class="wm-chips">
         <button type="button" data-q="prix">Les prix</button>
         <button type="button" data-q="delai">Les délais</button>
@@ -538,14 +572,14 @@
         <button type="button" data-q="commencer">Commencer</button>
       </div>
     </div>
-    <button id="voiceBtn" type="button">🎙 Parler à l'agent vocal</button>
+    <button id="voiceBtn" type="button">Discuter avec un chatbot</button>
   </div>
   <script>
   (function(){
     var answers={
       prix:"Un site complet pour un commerce local commence à un prix sur mesure, aux alentours de la centaine de dollars. Tu vois le résultat avant de payer le solde.",
       delai:"Ton site est prêt en moins de deux jours, maximum deux jours, dès que j'ai tes informations de base.",
-      services:"Je crée des sites pour cafés, barbiers, fleuristes, boutiques, restaurants et gyms, avec boutique en ligne, rendez-vous, agent vocal IA et visibilité Google.",
+      services:"Je crée des sites pour cafés, barbiers, fleuristes, boutiques, restaurants et gyms, avec site e-commerce, rendez-vous, agent vocal IA et visibilité Google.",
       commencer:"Écris un courriel à alexis-sites@muse.ai avec le nom de ton commerce. L'évaluation est gratuite et sans engagement.",
       defaut:"Je peux te parler des prix, des délais et des services. Pour le reste, écris à alexis-sites@muse.ai, réponse rapide."
     };
@@ -556,6 +590,11 @@
       if(/d[ée]lai|temps|jours|rapide|quand/.test(q))return speak(answers.delai);
       if(/service|fait|site|boutique|agent/.test(q))return speak(answers.services);
       if(/commenc|contact|courriel|email|appel/.test(q))return speak(answers.commencer);
+      if(/e-?commerce|boutique|vendre|panier/.test(q))return speak("Oui, je crée des sites e-commerce complets : catalogue, panier, paiement sécurisé et tunnel de conversion optimisé, prix sur mesure.");
+      if(/marketing|pub|publicit|instagram|réseaux|reseaux/.test(q))return speak("Je fais aussi le marketing numérique : publicité Google et Meta, SEO local, réseaux sociaux et contenu photo vidéo.");
+      if(/logo|marque|identit/.test(q))return speak("Je crée ton logo et ton identité visuelle complète, cohérente sur ton site et tes réseaux sociaux.");
+      if(/google|seo|visible|trouv/.test(q))return speak("Ton site est déclaré à Google et Bing dès le départ, avec sitemap, titres optimisés et compteur de visites.");
+      if(/vocal|téléphone|telephone|réceptionniste|receptionniste/.test(q))return speak("L'agent vocal IA répond à tes appels 24 h sur 24, qualifie les demandes et prend les rendez-vous.");
       speak(answers.defaut);}
     btn.addEventListener('click',function(){
       panel.classList.toggle('open');
@@ -566,18 +605,23 @@
         r.onresult=function(e){reply(e.results[0][0].transcript);};
         r.onerror=function(){};setTimeout(function(){try{r.start();}catch(e){}},1400);}catch(e){}}
     });
+    var inp=document.getElementById('voiceInput');
+    function sendQ(){if(inp.value.trim()){reply(inp.value);inp.value='';}}
+    document.getElementById('voiceSend').addEventListener('click',sendQ);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter')sendQ();});
     panel.querySelectorAll('[data-q]').forEach(function(b){b.addEventListener('click',function(){reply(b.getAttribute('data-q'));});});
   })();
   </script>
 
 <p style="text-align:center;line-height:2.2">
 <a href="creation-site-web-montreal.html">Création de site</a> · <a href="refonte-site-web.html">Refonte</a> ·
-<a href="boutique-en-ligne.html">Boutique en ligne</a> · <a href="agent-vocal-ia.html">Agent vocal IA</a> ·
+<a href="boutique-en-ligne.html">Site e-commerce</a> · <a href="agent-vocal-ia.html">Agent vocal IA</a> ·
 <a href="chatbot-ia.html">Chatbot IA</a> · <a href="automatisation-ia.html">Automatisation IA</a> ·
 <a href="seo-local-montreal.html">SEO local</a> · <a href="maintenance-site-web.html">Maintenance</a> ·
-<a href="realisations.html">Réalisations</a> · <a href="prix.html">Prix</a> ·
+<a href="strategie-de-marque.html">Marque et logo</a> · <a href="reseaux-sociaux.html">Réseaux sociaux</a> · <a href="marketing-numerique.html">Marketing numérique</a> · <a href="production-contenu.html">Photo et vidéo</a> · <a href="realisations.html">Réalisations</a> · <a href="prix.html">Prix</a> ·
 <a href="evaluation.html">Évaluation gratuite</a> · <a href="faq.html">FAQ</a> ·
 <a href="a-propos.html">À propos</a> · <a href="contact.html">Contact</a></p>
+<div class="wm-marquee" aria-hidden="true"><div class="wm-marquee-track" style="animation-direction:reverse"><span>Sites web</span><span class="acc">✦</span><span>E-commerce</span><span class="acc">✦</span><span>Agent vocal IA</span><span class="acc">✦</span><span>Automatisation IA</span><span class="acc">✦</span><span>Marketing numérique</span><span class="acc">✦</span><span>SEO local</span><span class="acc">✦</span><span>Stratégie de marque</span><span class="acc">✦</span><span>Réseaux sociaux</span><span class="acc">✦</span><span>Chatbot IA</span><span class="acc">✦</span><span>Montréal</span><span class="acc">✦</span><span>Sites web</span><span class="acc">✦</span><span>E-commerce</span><span class="acc">✦</span><span>Agent vocal IA</span><span class="acc">✦</span><span>Automatisation IA</span><span class="acc">✦</span><span>Marketing numérique</span><span class="acc">✦</span><span>SEO local</span><span class="acc">✦</span><span>Stratégie de marque</span><span class="acc">✦</span><span>Réseaux sociaux</span><span class="acc">✦</span><span>Chatbot IA</span><span class="acc">✦</span><span>Montréal</span><span class="acc">✦</span></div></div>
   <!-- FINAL -->
   <section class="final" id="final">
     <h2 class="display">Ton site.<br>En moins de <span class="acc">deux jours.</span><br>Maximum deux jours.</h2>
